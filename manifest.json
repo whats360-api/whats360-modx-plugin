@@ -1,0 +1,89 @@
+{
+  "name": "Whats360",
+  "package": "whats360",
+  "version": "1.0.0-pl",
+  "release": "pl",
+  "namespace": "whats360",
+  "namespace_path": "{core_path}components/whats360/",
+  "assets_path": "{assets_path}components/whats360/",
+  "modx": {
+    "min": "3.0.0",
+    "max": null,
+    "database": "mysql",
+    "php": ">=8.1"
+  },
+  "license": "GPL-2.0-or-later",
+  "category": "Communication",
+  "manager_page": {
+    "action": "index",
+    "namespace": "whats360",
+    "menu": "Extras > Whats360"
+  },
+  "system_settings": [
+    {
+      "key": "whats360.token",
+      "type": "text-password",
+      "area": "whats360",
+      "description": "Whats360 API token"
+    },
+    {
+      "key": "whats360.instance_id",
+      "type": "textfield",
+      "area": "whats360",
+      "description": "Whats360 instance id"
+    },
+    {
+      "key": "whats360.device_id",
+      "type": "textfield",
+      "area": "whats360",
+      "description": "Optional device id"
+    },
+    {
+      "key": "whats360.default_recipients",
+      "type": "textfield",
+      "area": "whats360",
+      "description": "Default recipients, comma separated"
+    },
+    {
+      "key": "whats360.api_base",
+      "type": "textfield",
+      "area": "whats360",
+      "description": "API base URL"
+    },
+    {
+      "key": "whats360.templates",
+      "type": "textarea",
+      "area": "whats360",
+      "description": "JSON with the three message templates"
+    }
+  ],
+  "database_table": {
+    "name": "whats360_log",
+    "created_on_install": true,
+    "dropped_on_uninstall": true
+  },
+  "files": {
+    "core": [
+      "index.class.php",
+      "src/Client.php",
+      "src/Service.php",
+      "processors/mgr/*.php",
+      "templates/home.tpl",
+      "lexicon/ar/default.inc.php",
+      "lexicon/en/default.inc.php",
+      "docs/"
+    ],
+    "assets": [
+      "connector.php",
+      "css/mgr/whats360.css",
+      "js/mgr/whats360.js"
+    ]
+  },
+  "transport_package": "whats360-1.0.0-pl.transport.zip",
+  "links": {
+    "repository": "https://github.com/whats360-api/whats360-modx-plugin",
+    "release": "https://github.com/whats360-api/whats360-modx-plugin/releases/tag/v1.0.0",
+    "extras_page": "https://extras.modx.com/package/whats360",
+    "site": "https://whats360.live"
+  }
+}

@@ -1,0 +1,21 @@
+.w360 { max-width: 900px; padding: 16px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: #1f2937; }
+.w360-header h2 { margin: 0 0 4px; font-size: 22px; }
+.w360-sub { margin: 0 0 16px; color: #6b7280; }
+.w360-tabs { display: flex; gap: 4px; border-bottom: 1px solid #e5e7eb; margin-bottom: 16px; }
+.w360-tab { background: none; border: 0; border-bottom: 2px solid transparent; padding: 10px 14px; cursor: pointer; font-size: 14px; color: #4b5563; }
+.w360-tab.is-active { border-bottom-color: #0f9d6b; color: #065f46; font-weight: 600; }
+.w360-panel label { display: block; margin-bottom: 12px; font-size: 13px; font-weight: 600; color: #374151; }
+.w360-panel input, .w360-panel select, .w360-panel textarea { display: block; width: 100%; margin-top: 4px; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px; font-weight: 400; box-sizing: border-box; }
+.w360-actions { display: flex; align-items: center; gap: 10px; margin: 12px 0; }
+.w360-btn { padding: 8px 14px; border: 1px solid #d1d5db; background: #f9fafb; border-radius: 6px; cursor: pointer; font-size: 14px; }
+.w360-btn.primary { background: #0f9d6b !important; border-color: #0f9d6b !important; color: #ffffff !important; font-weight: 600; }
+.w360-btn.danger { color: #b91c1c; border-color: #fecaca; background: #fef2f2; }
+.w360-status { font-size: 13px; }
+.w360-status.ok { color: #047857; }
+.w360-status.error { color: #b91c1c; }
+.w360-note { background: #f3f4f6; border-left: 3px solid #10b981; padding: 10px 12px; font-size: 13px; color: #374151; margin-bottom: 14px; }
+.w360-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.w360-table th, .w360-table td { border-bottom: 1px solid #e5e7eb; padding: 6px 8px; text-align: left; vertical-align: top; }
+.w360-success { color: #047857; font-weight: 600; }
+.w360-failed { color: #b91c1c; font-weight: 600; }
+.is-hidden { display: none !important; }

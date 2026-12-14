@@ -1,0 +1,8 @@
+Whats360 for MODX - changelog
+
+1.0.0-pl (2026-12-14)
+- First release.
+- Connection settings with a Test connection button.
+- Send text, image and document messages.
+- Three message templates with placeholders.
+- Send log with status, API answer and duration.

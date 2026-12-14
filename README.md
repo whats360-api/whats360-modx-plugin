@@ -22,7 +22,7 @@ Free plan available · free trial, no credit card required · full REST API
 
 ## Install
 
-1. Download `whats360-1.0.0-pl.transport.zip` from the releases, or build it yourself (see `_build`).
+1. Download `whats360-1.0.1-pl.transport.zip` from the [releases](https://github.com/whats360-api/whats360-modx-plugin/releases/tag/v1.0.1), or build it yourself (see `_build`).
 2. In the MODX manager open **Extras > Installer**, click **Add New Package**, choose **Search Locally for Packages** after copying the zip into `core/packages/`, then install it.
 3. Open **Extras > Whats360**.
 
@@ -80,6 +80,14 @@ Per screen guides, in both languages:
 - The same reference is built into the manager page: open **Extras > Whats360** and click the **Help** tab.
 
 ![Icon](icon.png)
+
+
+## Guides (PDF)
+
+- [English guide](docs/guide-en.pdf)
+- [الدليل العربي](docs/guide-ar.pdf)
+
+Both are built from the same content as the pages above and contain screenshots taken from a live MODX 3.2.4 installation.
 
 ## Screenshots
 

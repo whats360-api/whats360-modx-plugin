@@ -67,6 +67,20 @@ _build/build.transport.php # modPackageBuilder script
 
 Run `php _build/build.transport.php` from the MODX root. The zip lands in `core/packages/`.
 
+
+## Documentation
+
+Package metadata: [`manifest.json`](manifest.json) - namespace, the six system settings, the `whats360_log` table and the links.
+
+Per screen guides, in both languages:
+
+- English: [Connection and Send](docs/en/01-connection-and-send.md) - [Templates, Log and Help](docs/en/02-templates-log-and-help.md)
+- Arabic: [الاتصال والإرسال](docs/ar/01-connection-and-send.md) - [القوالب واللوج وHelp](docs/ar/02-templates-log-and-help.md)
+- Full Arabic guide: [docs/GUIDE-ar.md](docs/GUIDE-ar.md)
+- The same reference is built into the manager page: open **Extras > Whats360** and click the **Help** tab.
+
+![Icon](icon.png)
+
 ## Screenshots
 
 ![Connection tab](docs/screenshots/01-connection.png)

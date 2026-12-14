@@ -1,7 +1,7 @@
 {
   "name": "Whats360",
   "package": "whats360",
-  "version": "1.0.0-pl",
+  "version": "1.0.1-pl",
   "release": "pl",
   "namespace": "whats360",
   "namespace_path": "{core_path}components/whats360/",
@@ -79,7 +79,7 @@
       "js/mgr/whats360.js"
     ]
   },
-  "transport_package": "whats360-1.0.0-pl.transport.zip",
+  "transport_package": "whats360-1.0.1-pl.transport.zip",
   "links": {
     "repository": "https://github.com/whats360-api/whats360-modx-plugin",
     "release": "https://github.com/whats360-api/whats360-modx-plugin/releases/tag/v1.0.0",

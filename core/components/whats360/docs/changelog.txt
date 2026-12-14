@@ -1,3 +1,8 @@
+1.0.1-pl (2026-12-14)
+- Added a Help tab in the manager page documenting every screen, setting and button.
+- Documentation added per screen in English and Arabic (docs/en, docs/ar) and linked from the README.
+- Added manifest.json describing the namespace, the six system settings and the whats360_log table.
+
 Whats360 for MODX - changelog
 
 1.0.0-pl (2026-12-14)

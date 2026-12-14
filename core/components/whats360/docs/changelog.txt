@@ -1,3 +1,5 @@
+NOTE: 1.0.1 is built and ready (31,139 bytes, 52 entries, includes the Help tab) but NOT published yet - it goes to modx.com after the Extras review opens editing. The repository stays at 1.0.0 until then.
+
 1.0.1-pl (2026-12-14)
 - Added a Help tab in the manager page documenting every screen, setting and button.
 - Documentation added per screen in English and Arabic (docs/en, docs/ar) and linked from the README.

@@ -84,10 +84,12 @@ Per screen guides, in both languages:
 
 ## Guides (PDF)
 
-- [English guide](docs/guide-en.pdf)
-- [الدليل العربي](docs/guide-ar.pdf)
+Two complete manuals, built from the screenshots and text of a live MODX 3.2.4 installation:
 
-Both are built from the same content as the pages above and contain screenshots taken from a live MODX 3.2.4 installation.
+- [English guide](docs/guide-en.pdf) - 13 pages, 13 sections: what the extra does, installation, the connection tab, the send tab, templates and variables, the send log, the Help tab, the six system settings, a first-run walkthrough from an empty page to a delivered message, troubleshooting (symptom / cause / fix), security and permissions, FAQ, and links.
+- [الدليل العربي](docs/guide-ar.pdf) - 14 pages, the same 13 sections in Arabic, laid out right to left.
+
+Both are written as manuals, not cheat sheets. Every section explains the screen in full, every screenshot is introduced by a paragraph saying what you are about to see and when you need it, and followed by a numbered list of what to do on that screen.
 
 ## Screenshots
 
